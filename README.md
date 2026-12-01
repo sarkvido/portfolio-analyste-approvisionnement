@@ -1,10 +1,7 @@
-# Portfolio — Komi David ABOTSITSE (site GitHub Pages)
+# Site portfolio — Komi David ABOTSITSE
+Analyste de données | Analyste intelligence d'affaires
 
-Site portfolio gratuit et open source (HTML/CSS, aucun coût) hébergé sur GitHub Pages :
-**https://sarkvido.github.io**
+Site publié : https://sarkvido.github.io/portfolio-analyste-approvisionnement/
 
-Il présente 8 projets documentés avec captures de tableaux de bord :
-3 projets d'analyste d'approvisionnement (Power BI + SQL), 2 dashboards Power BI de ventes,
-1 projet MSBI / SQL Server, 1 projet de machine learning (UQO) et 1 projet TypeScript.
-
-Aucune suppression n'a été faite sur les dépôts d'origine : chaque projet du site pointe vers son dépôt GitHub.
+Présente 5 projets : 2 tableaux de bord Power BI de ventes (Superstore, Jenny's Beauty Store),
+un environnement MSBI / SQL Server, des ateliers de machine learning (UQO) et un projet TypeScript / SolidJS.
