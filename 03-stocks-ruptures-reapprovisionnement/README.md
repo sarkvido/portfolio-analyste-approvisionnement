@@ -1,4 +1,6 @@
 # Projet 3 — Stocks, ruptures et réapprovisionnement
+
+![Dashboard](dashboard.svg)
 **Question d'affaires :** quels articles vont manquer, quand, et combien commander — avant la rupture, pas après ?
 **Résultats vérifiés :** 23 SKU suivis, **4 SKU à risque** (stock sous le point de commande), valeur du stock **187 128 $**, quantité totale recommandée **1 100 unités** selon la règle ROP documentée.
 **Compétences :** point de commande et stock de sécurité (formules explicites), classification ABC, priorisation par jours de couverture, transformation d'une analyse en liste d'actions pour l'acheteur.
