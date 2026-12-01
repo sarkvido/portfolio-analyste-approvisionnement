@@ -1,0 +1,13 @@
+supplier_id,supplier_name,region,main_category,standard_lead_time_days,payment_terms_days,incoterm
+F001,Nordal Composants Inc.,"Québec, QC",Composants,7,45,DAP
+F002,Pacific Plastics Ltd.,"Vancouver, BC",Plastiques,12,45,FCA
+F003,MétalPrécision Ltée,"Montréal, QC",Métaux,10,45,EXW
+F004,Emballages St-Laurent,"Trois-Rivières, QC",Emballage,5,45,FCA
+F005,Global Electronics Co.,"Toronto, ON",Électronique,21,45,FCA
+F006,Textiles Boréal,"Sherbrooke, QC",Textiles,14,45,DAP
+F007,Chimie Verte Canada,"Hamilton, ON",Chimie,9,60,FCA
+F008,LogiPièces Express,"Laval, QC",Pièces,4,45,DAP
+F009,Acier Atlantique,"Halifax, NS",Métaux,16,30,FCA
+F010,FourniPro Distribution,"Gatineau, QC",Fournitures,6,45,DAP
+F011,Composants Asie-Pacifique,Import - Shenzhen,Électronique,35,30,DAP
+F012,Papier & Carton Plus,"Drummondville, QC",Emballage,8,45,EXW
